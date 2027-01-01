@@ -42,7 +42,7 @@ Do not hold `K3` or `K4` during power-up because `D3` and `D4` are ESP8266 boot-
 
 ## 3D Printed Enclosure
 
-All four parts are modeled parametrically from scratch in Build123d: a slim rear shell, a solid-backed front bezel with four corner alignment pins for the OLED board, a four-button strip with breakaway bridges, and a plain 65° desk stand.
+All four parts are modeled parametrically from scratch: a slim rear shell, a solid-backed front bezel with four corner alignment pins for the OLED board, a four-button strip with breakaway bridges, and a plain 65° desk stand.
 
 Recommended FDM print settings for PETG or PLA:
 - Nozzle `0.4 mm`, layer height `0.16 mm`
@@ -60,10 +60,6 @@ Recommended FDM print settings for PETG or PLA:
 ## Repository Layout
 
 - `firmware/`: PlatformIO project containing `d1_mini` and `hw_test` environments
-- `cad/`: Parametric Build123d Python scripts and exported `.step` models
+- `cad/`: Parametric Python CAD scripts and exported `.step` models
 - `stl/`: Ready-to-print `.stl` files including the plain 65° desk stand
 - `docs/images/`: Front and back 3D renders
-
-## Credits
-
-The compact form factor draws inspiration from MakerWorld model #2801206 by Leroyd. All CAD geometry in this repository is built from scratch in Build123d. Weather data comes from Open-Meteo, and OLED graphics use U8g2.
