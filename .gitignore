@@ -66,3 +66,13 @@ vcpkg_installed/
 # test output & cache
 Testing/
 .cache/
+
+# PlatformIO / local build artifacts
+.pio/
+.vscode/
+firmware/include/secrets.h
+
+# Local CAD previews
+*.glb
+*.png
+*.svg
