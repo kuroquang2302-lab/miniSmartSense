@@ -44,18 +44,16 @@ Do not hold `K3` or `K4` during power-up because `D3` and `D4` are ESP8266 boot-
 
 All four parts are modeled parametrically from scratch: a slim rear shell, a solid-backed front bezel with four corner alignment pins for the OLED board, a four-button strip with breakaway bridges, and a plain 65° desk stand.
 
-Recommended FDM print settings for PETG or PLA:
-- Nozzle `0.4 mm`, layer height `0.16 mm`
+Recommended print settings for PETG or PLA:
+- `0.4 mm` nozzle, `0.16 mm` layer height
 - `3` walls, `15–20%` Gyroid infill
-- Supports `OFF` for every part; place the front bezel face-down on a textured PEI sheet
-- Print `02_buttons_4x.stl` on the same plate as the stand so PETG cools evenly between layers, then clip the three runner bridges flush with side cutters before assembly
+- No supports
 
-## Quick Start
+## How to?
 
-1. Copy `firmware/include/secrets.example.h` to `firmware/include/secrets.h` and enter your Wi-Fi credentials.
-2. Open `firmware/` in PlatformIO. Upload `[env:hw_test]` first to verify I2C, buttons, DHT11, and LDR values over Serial at `115200`, then upload `[env:d1_mini]`.
-3. Print the four files in `stl/`.
-4. Wire internally with flexible 24–28 AWG cable, insulate the ESP-12F metal shield with Kapton tape, and snap the bezel into the shell.
+1. Copy `firmware/include/secrets.example.h` to `firmware/include/secrets.h` and fill in your Wi-Fi credentials.
+2. Open `firmware/` in PlatformIO and upload `[env:d1_mini]`, or `[env:hw_test]` to check hardware over Serial.
+3. Print the four parts in `stl/`, wire the components using the pinout table above, and snap the enclosure together.
 
 ## Repository Layout
 
