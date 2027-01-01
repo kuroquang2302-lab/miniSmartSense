@@ -74,5 +74,6 @@ firmware/include/secrets.h
 
 # Local CAD previews
 *.glb
-*.png
 *.svg
+*.png
+!docs/images/*.png
